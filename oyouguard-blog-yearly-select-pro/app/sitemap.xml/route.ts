@@ -1,0 +1,1 @@
+<contents of sitemap.xml route>

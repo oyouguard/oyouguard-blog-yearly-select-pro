@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>오유가드 × 황금부엉이 — 만세력 사주 & 토정 월별 해석</title>
+  <link rel="stylesheet" href="assets/style.css?v=20250914" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="오유가드 로고" onerror="this.src='assets/logo.png'" />
+      <div class="brand-text">
+        <h1>오유가드 × 황금부엉이</h1>
+        <p class="sub">만세력 기반 ‘원문 테이블’ + 토정비결 현대식 월별 해석</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>기본 정보</h2>
+      <div class="form-grid">
+        <label>이름
+          <input id="userName" type="text" placeholder="성함을 입력하세요" />
+        </label>
+        <label>성별
+          <select id="gender">
+            <option value="">선택</option>
+            <option>남</option>
+            <option>여</option>
+          </select>
+        </label>
+        <label>달력
+          <select id="calendarType">
+            <option>양력</option>
+            <option>음력</option>
+          </select>
+        </label>
+        <label>생년월일
+          <input id="birthDate" type="date" />
+        </label>
+        <label>출생시각
+          <input id="birthTime" type="time" value="12:00" />
+        </label>
+        <label>해석년도
+          <input id="targetYear" type="number" min="1900" max="2100" value="2025" />
+        </label>
+      </div>
+      <div class="options">
+        <span>표시 항목</span>
+        <label><input type="checkbox" id="chkWealth" checked /> 재물운</label>
+        <label><input type="checkbox" id="chkRelation" checked /> 인연운</label>
+        <label><input type="checkbox" id="chkHealth" checked /> 건강운</label>
+        <label><input type="checkbox" id="chkChildren" /> 자녀운</label>
+        <label><input type="checkbox" id="chkGoods" checked /> 굿즈 추천</label>
+      </div>
+      <div class="actions">
+        <button class="btn primary" onclick="generateResult()">해석 보기</button>
+        <button class="btn" onclick="demoFill()">데모 채우기</button>
+      </div>
+    </section>
+
+    <section id="resultArea"></section>
+  </main>
+
+  <footer class="site-footer">
+    <small>ⓒ 오유가드. 본 결과는 참고용 안내이며, 중요한 결정은 전문가 상담을 권합니다.</small>
+  </footer>
+
+  <script src="assets/app.js?v=20250914"></script>
+  <script>
+    function demoFill(){
+      document.getElementById('userName').value = '홍길동';
+      document.getElementById('gender').value = '남';
+      document.getElementById('calendarType').value = '양력';
+      document.getElementById('birthDate').value = '1991-03-15';
+      document.getElementById('birthTime').value = '09:30';
+      document.getElementById('targetYear').value = new Date().getFullYear();
+    }
+  </script>
+</body>
+</html>

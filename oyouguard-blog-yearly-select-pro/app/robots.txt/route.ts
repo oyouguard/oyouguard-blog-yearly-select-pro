@@ -1,0 +1,1 @@
+<contents of robots.txt route>
